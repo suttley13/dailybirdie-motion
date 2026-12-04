@@ -56,6 +56,14 @@
    "feed": "courses",
    "state": "ready"
   },
+  "10ec92de27170946ed9f5afc09ffc0fd54f261f1f8f36152aed42686cdb52863": {
+   "attempts": 1,
+   "builder": "2c4d565244d4c321",
+   "course": 172,
+   "fails": [],
+   "feed": "v3/courses",
+   "state": "ready"
+  },
   "10fd7bdc67265cffc04016b2c4911f4f66c0161ff0985353437ee47ae2e37d00": {
    "attempts": 1,
    "builder": "3d2c049dd6dc995e",
