@@ -599,6 +599,17 @@
    "feed": "courses",
    "state": "ready"
   },
+  "75ec3689cb11a78d4e3419ecac4046991c6f6ab4cc4898cce5d37c894c5e69c8": {
+   "attempts": 1,
+   "builder": "2c4d565244d4c321",
+   "course": 180,
+   "fails": [
+    "manifest marks placeholder art",
+    "artwork is flat (0.73), likely the placeholder"
+   ],
+   "feed": "courses",
+   "state": "refused"
+  },
   "7a598acffc8e01d5a4f2cb085a5b879fb44f43661710114ad0a2c9611b043470": {
    "attempts": 1,
    "builder": "730bcee967f3de22",
