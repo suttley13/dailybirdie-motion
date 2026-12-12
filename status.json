@@ -512,6 +512,14 @@
    "feed": "v3/courses",
    "state": "ready"
   },
+  "670baaafdce7d1e60bdded03e68f9b6fecfec350371235b4f45e0402a6142d77": {
+   "attempts": 1,
+   "builder": "2c4d565244d4c321",
+   "course": 182,
+   "fails": [],
+   "feed": "v3/courses",
+   "state": "ready"
+  },
   "6b6d44214a0c38d1554fe1a6b0719e0191b84d02faf761738707e66c87d0fdd1": {
    "attempts": 1,
    "builder": "2c4d565244d4c321",
@@ -978,6 +986,14 @@
    "attempts": 1,
    "builder": "2c4d565244d4c321",
    "course": 171,
+   "fails": [],
+   "feed": "courses",
+   "state": "ready"
+  },
+  "c34b2a879d39d006ee45f8a6fa9fe99ae689d1f6c656520530bcc3ff6708956c": {
+   "attempts": 1,
+   "builder": "2c4d565244d4c321",
+   "course": 182,
    "fails": [],
    "feed": "courses",
    "state": "ready"
