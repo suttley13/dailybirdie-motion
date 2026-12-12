@@ -64,6 +64,14 @@
    "feed": "courses",
    "state": "ready"
   },
+  "1049094ba5c64f224106e306ebf29854967fc6378c6561634c73168f94990ed4": {
+   "attempts": 1,
+   "builder": "2c4d565244d4c321",
+   "course": 180,
+   "fails": [],
+   "feed": "courses",
+   "state": "ready"
+  },
   "10ec92de27170946ed9f5afc09ffc0fd54f261f1f8f36152aed42686cdb52863": {
    "attempts": 1,
    "builder": "2c4d565244d4c321",
@@ -534,6 +542,14 @@
    "course": 162,
    "fails": [],
    "feed": "courses",
+   "state": "ready"
+  },
+  "6cea71e5aa9ff711917604c7f40bca8f4d0863173b1807fac072c435edc688a7": {
+   "attempts": 1,
+   "builder": "2c4d565244d4c321",
+   "course": 180,
+   "fails": [],
+   "feed": "v3/courses",
    "state": "ready"
   },
   "6fde6c1e17ee18e0e91d0c65ba0e2998fe991c4dfa68f60e350fb5cf0885fa33": {
@@ -1282,6 +1298,17 @@
    "fails": [],
    "feed": "courses",
    "state": "ready"
+  },
+  "fae2c35e56add0fb0020c57deed9c8d8f81b772c17f6df464bc30de2e5d79279": {
+   "attempts": 1,
+   "builder": "2c4d565244d4c321",
+   "course": 181,
+   "fails": [
+    "manifest marks placeholder art",
+    "artwork is flat (0.80), likely the placeholder"
+   ],
+   "feed": "courses",
+   "state": "refused"
   },
   "fc4cda9671aa6a64549326f15df6e4c5221bc0bb238ca1948e204538c7aeaba0": {
    "attempts": 1,
