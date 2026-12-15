@@ -204,6 +204,14 @@
    "feed": "v2/courses",
    "state": "ready"
   },
+  "28319de8021cdc3aea6039af4502ffd3b8e5dc60db87742d245b0b98b791b72f": {
+   "attempts": 1,
+   "builder": "2c4d565244d4c321",
+   "course": 184,
+   "fails": [],
+   "feed": "courses",
+   "state": "ready"
+  },
   "284d87b3407aaedbf4fde5163bcf98fece79062c5389b1b05658f2ba31008b1a": {
    "attempts": 1,
    "builder": "3d2c049dd6dc995e",
