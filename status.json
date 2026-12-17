@@ -1,5 +1,13 @@
 {
  "artworks": {
+  "0178ced870dc12c47ffa3f4432975353e8f15fd4d7b0b660d13adf458946d6be": {
+   "attempts": 1,
+   "builder": "2c4d565244d4c321",
+   "course": 187,
+   "fails": [],
+   "feed": "v2/courses",
+   "state": "ready"
+  },
   "029c5e26e2bdf342ef02e7020d203af40d3644ead1aadc7fac6e3ec6d4a040c3": {
    "attempts": 1,
    "builder": "2c4d565244d4c321",
@@ -844,6 +852,14 @@
    "attempts": 1,
    "builder": "3d2c049dd6dc995e",
    "course": 117,
+   "fails": [],
+   "feed": "courses",
+   "state": "ready"
+  },
+  "92c197f5df78817e0c1d9874869828f02e5ac33b0041f15ef1ca35d6c4723bc0": {
+   "attempts": 1,
+   "builder": "2c4d565244d4c321",
+   "course": 187,
    "fails": [],
    "feed": "courses",
    "state": "ready"
