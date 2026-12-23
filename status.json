@@ -1,5 +1,16 @@
 {
  "artworks": {
+  "0048428fc16e6489a364b0e3c5792cfe024e3e3e299ae0d3a0950975a51e531a": {
+   "attempts": 1,
+   "builder": "2c4d565244d4c321",
+   "course": 193,
+   "fails": [
+    "manifest marks placeholder art",
+    "artwork is flat (0.75), likely the placeholder"
+   ],
+   "feed": "courses",
+   "state": "refused"
+  },
   "0178ced870dc12c47ffa3f4432975353e8f15fd4d7b0b660d13adf458946d6be": {
    "attempts": 1,
    "builder": "2c4d565244d4c321",
