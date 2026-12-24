@@ -1011,6 +1011,16 @@
    "feed": "courses",
    "state": "ready"
   },
+  "a8ea912fcea0d022186a6003d26f06af6a58d730bf42b09ebd8dc247e69aa4a1": {
+   "attempts": 1,
+   "builder": "2c4d565244d4c321",
+   "course": 193,
+   "fails": [
+    "H2 green cover 0.39"
+   ],
+   "feed": "v2/courses",
+   "state": "refused"
+  },
   "a8fc5dd36a90ffb11a540ebc16aa1f11f5e5da7d42a8a15cbe6a3e05910448c4": {
    "attempts": 1,
    "builder": "2c4d565244d4c321",
@@ -1436,6 +1446,14 @@
    "course": 127,
    "fails": [],
    "feed": "v2/courses",
+   "state": "ready"
+  },
+  "f0bb319b4c91eac87f8e352c7b499d028ffef4df3626822938c7f4ec32ebaa40": {
+   "attempts": 1,
+   "builder": "2c4d565244d4c321",
+   "course": 193,
+   "fails": [],
+   "feed": "courses",
    "state": "ready"
   },
   "f2a8304a888657ac72652260813bbb0d2e63e9da82ba010df126f9153c0d72d7": {
