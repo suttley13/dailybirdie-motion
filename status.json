@@ -1448,6 +1448,14 @@
    "feed": "courses",
    "state": "ready"
   },
+  "ee701ad4bd17e14148dd3f2abf57d238f682f5d4e27561fd05a741995462165e": {
+   "attempts": 1,
+   "builder": "2c4d565244d4c321",
+   "course": 196,
+   "fails": [],
+   "feed": "courses",
+   "state": "ready"
+  },
   "ef42fe55259cbb91d1b159e563001ae2a422866c8bd572b6e192c428805a548f": {
    "attempts": 1,
    "builder": "3d2c049dd6dc995e",
