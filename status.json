@@ -159,6 +159,14 @@
    "feed": "courses",
    "state": "refused"
   },
+  "17caccd934a2ec721d1e642133181845b9bb31870f46937eb17b999a7ebaf3c6": {
+   "attempts": 1,
+   "builder": "2c4d565244d4c321",
+   "course": 197,
+   "fails": [],
+   "feed": "v3/courses",
+   "state": "ready"
+  },
   "188803470b2cf7886aae1789b36f0879fe4f9640c4fb0654abccfdcf0168b34a": {
    "attempts": 1,
    "builder": "2c4d565244d4c321",
