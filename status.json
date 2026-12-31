@@ -1261,6 +1261,16 @@
    "feed": "courses",
    "state": "ready"
   },
+  "be38972b9d8abd661dbf2e66f766f699b13a2d640215643ab010ccaf8865bb1d": {
+   "attempts": 1,
+   "builder": "2c4d565244d4c321",
+   "course": 205,
+   "fails": [
+    "H3 no fairway stops"
+   ],
+   "feed": "courses",
+   "state": "refused"
+  },
   "c12a3f074183506cfcef0703790957238e7feccb1425522d4eb6b8f41a4172b5": {
    "attempts": 1,
    "builder": "3d2c049dd6dc995e",
@@ -1347,6 +1357,14 @@
    "course": 123,
    "fails": [],
    "feed": "courses",
+   "state": "ready"
+  },
+  "caf07d56093e2b3ec58d2a2f8be025f476d8d738141225d76013a913f3e594af": {
+   "attempts": 1,
+   "builder": "2c4d565244d4c321",
+   "course": 205,
+   "fails": [],
+   "feed": "v3/courses",
    "state": "ready"
   },
   "cc2e13c36b52e5fd2beff69dc78cdcabee7e886db52ff2412602aa440902477d": {
